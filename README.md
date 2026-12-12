@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [205TF releases Clarenville](https://205.tf/typefaces/collection/clarenville) - A 110-style serif by Matthieu Cortat whose morphing axis slides between Baskerville and Clarendon models.
 - [Holm Studio shares the making of its painted 3D web piece What the Rain Saw](https://designcompass.org/en/2026/12/07/holm-studio-what-the-rain-saw/) - A scroll-driven browser artwork that renders a frozen rainy city with Blender depth and oil-paint brush strokes.
 - [Apple names the 2026 App Store Awards winners](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/) - (Not Boring) Camera takes iPhone App of the Year, while the screen-sketching app Mockup wins on iPad.
 - [Insomnia Cookies rebrands with &Walsh around a photo of a bitten cookie](https://www.creativebloq.com/news/this-brand-really-takes-the-cookie-with-its-photorealistic-logo-design) - The late-night bakery drops its moon-like illustrated mark for a photorealistic cookie with one big bite missing.
